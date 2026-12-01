@@ -4,4 +4,5 @@
 [Module3](https://github.com/elkabelaya-org/KMPLearn_modules/tree/module3) \
 [Module4](https://github.com/elkabelaya-org/KMPLearn_modules/tree/module4) \
 [Module5](https://github.com/elkabelaya-org/KMPLearn_modules/tree/module5) \
-[Module5](https://github.com/elkabelaya-org/KMPLearn_modules/tree/module6)
+[Module5](https://github.com/elkabelaya-org/KMPLearn_modules/tree/module6) \
+[Module5](https://github.com/elkabelaya-org/KMPLearn_modules/tree/module7)
